@@ -1,0 +1,1 @@
+<template><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b2a5b"/><path d="M12 9l-6 7 6 7M20 9l6 7-6 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 8l-3 16" stroke="#e0852d" stroke-width="2.6" stroke-linecap="round"/></svg></template>

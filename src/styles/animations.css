@@ -1,0 +1,7 @@
+.page-enter-active,.page-leave-active{transition:opacity .25s ease,transform .25s ease}
+.page-enter-from{opacity:0;transform:translateY(14px)}.page-leave-to{opacity:0}
+.reveal{animation:rise .55s ease both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fade-enter-active,.fade-leave-active{transition:opacity .3s}.fade-enter-from,.fade-leave-to{opacity:0}
+.drop-enter-active,.drop-leave-active{transition:opacity .2s,transform .2s}.drop-enter-from,.drop-leave-to{opacity:0;transform:translateY(-8px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
